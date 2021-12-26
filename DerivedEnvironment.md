@@ -22,50 +22,22 @@ This exposes a `var child: ChildEnvironment` read-only property in the `ParentEn
 This child environment inherits the current dependencies of all its ancestor. They can be
 exposed using the `Dependency` property wrapper.
 
-You can also use this property wrapper is to define `DependencyAlias`'s using the
-`AliasBuilder` closure from the intializers:
-
-``` swift
-struct ParentEnvironment: GlobalEnvironment {
-  @DerivedEnvironment<ChildEnvironment>(aliases: {
-    $0.alias(\.main, to: \.mainQueue)
-  }) var child
-}
-```
-
 ## Initializers
 
-### `init(wrappedValue:aliases:)`
+### `init(wrappedValue:)`
 
 See `DerivedEnvironment` discussion
 
 ``` swift
-public init(wrappedValue: Value, aliases: ((AliasBuilder<Value>) -> AliasBuilder<Value>)? = nil) 
+public init(wrappedValue: Value) 
 ```
 
-### `init(aliases:)`
+### `init()`
 
 See `DerivedEnvironment` discussion
 
 ``` swift
-public init(aliases: ((AliasBuilder<Value>) -> AliasBuilder<Value>)? = nil) 
-```
-
-### `init(wrappedValue:aliases:)`
-
-See `DerivedEnvironment` discussion
-
-``` swift
-public init(wrappedValue: Environment,
-              aliases: ((AliasBuilder<Environment>) -> AliasBuilder<Environment>)? = nil) 
-```
-
-### `init(aliases:)`
-
-See `DerivedEnvironment` discussion
-
-``` swift
-public init(aliases: ((AliasBuilder<Environment>) -> AliasBuilder<Environment>)? = nil) 
+public init() 
 ```
 
 ## Properties
@@ -73,13 +45,6 @@ public init(aliases: ((AliasBuilder<Environment>) -> AliasBuilder<Environment>)?
 ### `wrappedValue`
 
 ``` swift
-@available(*, unavailable,
-             message: "@DerivedEnvironment should be used in a ComposableEnvironment class.")
+@available(*, unavailable, message: "@DerivedEnvironment should be used in a ComposableEnvironment class.")
   public var wrappedValue: Value 
-```
-
-### `wrappedValue`
-
-``` swift
-public var wrappedValue: Environment 
 ```

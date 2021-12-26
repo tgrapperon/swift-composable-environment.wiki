@@ -1,11 +1,9 @@
 <details>
 <summary>Types</summary>
 
-  - [AliasBuilder](./AliasBuilder)
+  - [ComposableDependencies](./ComposableDependencies)
   - [ComposableEnvironment](./ComposableEnvironment)
-  - [Dependencies](./Dependencies)
   - [Dependency](./Dependency)
-  - [DependencyAliases](./DependencyAliases)
   - [DerivedEnvironment](./DerivedEnvironment)
 
 </details>
@@ -14,15 +12,6 @@
 <summary>Protocols</summary>
 
   - [DependencyKey](./DependencyKey)
-  - [GlobalDependenciesAccessing](./GlobalDependenciesAccessing)
-  - [GlobalEnvironment](./GlobalEnvironment)
-
-</details>
-
-<details>
-<summary>Global Typealiases</summary>
-
-  - [ComposableDependencies](./ComposableDependencies)
 
 </details>
 
