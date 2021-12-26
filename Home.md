@@ -5,16 +5,36 @@
   - [DerivedEnvironment](./DerivedEnvironment):
     Use this property wrapper to declare child `ComposableEnvironment` in a
     `ComposableEnvironment` subclass.
-  - [ComposableDependencies](./ComposableDependencies):
-    This type acts as a namespace to reference your dependencies.
+  - [DerivedEnvironment](./DerivedEnvironment):
+    Use this property wrapper to declare some child `GlobalEnvironment` in a
+    `GlobalEnvironment` parent.
   - [Dependency](./Dependency):
     Use this property wrapper to declare depencies in a `ComposableEnvironment` subclass.
+  - [AliasBuilder](./AliasBuilder):
+    A type that is used to configure dependencies aliases when using the `DerivedEnvironment`
+    property wrapper.
+  - [Dependencies](./Dependencies):
+    This type acts as a namespace to reference your dependencies.
+  - [DependencyAliases](./DependencyAliases)
+  - [Dependency](./Dependency):
+    Use this property wrapper to access global depencies anywhere.
+  - [AliasBuilder](./AliasBuilder):
+    A type that is used to configure dependencies aliases when using the `DerivedEnvironment`
+    property wrapper.
 
 # Protocols
 
   - [DependencyKey](./DependencyKey):
-    Conform types to this protocol to define dependencies as `ComposableDependencies` computed
+    Conform types to this protocol to define dependencies as `Dependencies` computed
     properties.
+  - [GlobalDependenciesAccessing](./GlobalDependenciesAccessing):
+    A marker protocol that provides convenient access to global dependencies.
+  - [GlobalEnvironment](./GlobalEnvironment):
+    A protocol characterizing a type that has no local dependencies.
+
+# Global Typealiases
+
+  - [ComposableDependencies](./ComposableDependencies)
 
 # Extensions
 
