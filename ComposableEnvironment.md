@@ -86,8 +86,10 @@ LocalEnvironment()
 Identify a dependency to another one.
 
 ``` swift
-public func aliasing<Value>(_ dependency: WritableKeyPath<Dependencies, Value>,
-                              to default: WritableKeyPath<Dependencies, Value>) -> Self 
+public func aliasing<Value>(
+    _ dependency: WritableKeyPath<Dependencies, Value>,
+    to default: WritableKeyPath<Dependencies, Value>
+  ) -> Self 
 ```
 
 You can use this method to synchronize identical dependencies from different domains.

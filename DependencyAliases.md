@@ -26,14 +26,14 @@ public mutating func clear()
 public mutating func alias<T>(dependency: T, to default: T) where T: Hashable 
 ```
 
-### `canonicalAlias(for:)`
+### `standardAlias(for:)`
 
 ``` swift
-public func canonicalAlias<T>(for dependency: T) -> T where T: Hashable 
+public func standardAlias<T>(for dependency: T) -> T where T: Hashable 
 ```
 
-### `preimage(for:)`
+### `aliasing(with:)`
 
 ``` swift
-public func preimage<T>(for dependency: T) -> Set<T> where T: Hashable 
+public func aliasing<T>(with dependency: T) -> Set<T> where T: Hashable 
 ```
