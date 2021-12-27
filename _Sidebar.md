@@ -7,6 +7,8 @@
   - [Dependency](./Dependency)
   - [DependencyAliases](./DependencyAliases)
   - [DerivedEnvironment](./DerivedEnvironment)
+  - [GlobalDependenciesAccessing](./GlobalDependenciesAccessing)
+  - [GlobalEnvironment](./GlobalEnvironment)
 
 </details>
 

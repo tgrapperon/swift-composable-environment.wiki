@@ -34,6 +34,10 @@ class LocalEnvironment: ComposableEnvironment {
 
 > 
 
+## Inheritance
+
+[`GlobalEnvironment`](./GlobalEnvironment), [`GlobalEnvironment`](./GlobalEnvironment)
+
 ## Initializers
 
 ### `init()`
@@ -47,6 +51,12 @@ public required init()
 After using this initializer, you can chain `with(_:_:)` calls to set the values of
 individual dependencies. These values ill propagate to each child`DerivedEnvironment` as
 well as their own children `DerivedEnvironment`.
+
+### `init()`
+
+``` swift
+public required init() 
+```
 
 ## Methods
 

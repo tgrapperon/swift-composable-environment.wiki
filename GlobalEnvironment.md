@@ -1,21 +1,31 @@
 # GlobalEnvironment
 
-A protocol characterizing a type that has no local dependencies.
-
 ``` swift
-public protocol GlobalEnvironment: GlobalDependenciesAccessing 
+@available(*, deprecated, message: """
+  If you are transitioning from `GlobalEnvironment`, you should make sure that is type is a \
+  subclass of `ComposableEnvironment`.
+  
+  If your environment is a `struct`, replacing this by `class` should allow the project to build \
+  and run again as a temporary workaround.
+
+  If you are not transitioning from `GlobalEnvironment`, you should not have to use this type \
+  at all. It is only provided to help transitioning projects from `GlobalEnvironment` to \
+  `ComposableEnvironment`.
+  """)
+open class GlobalEnvironment: ComposableEnvironment 
 ```
-
-If your environment has no local dependencies, that is, if all dependencies are global, you can
-make it conform to `GlobalEnvironment`. This opens access to environment-less pullbacks on
-Reducers using this environment.
-
-The only requirement is to provide an argument-less initializer. A default implementation is
-provided.
 
 ## Inheritance
 
-[`GlobalDependenciesAccessing`](./GlobalDependenciesAccessing)
+[`ComposableEnvironment`](./ComposableEnvironment), [`ComposableEnvironment`](./ComposableEnvironment), [`GlobalDependenciesAccessing`](./GlobalDependenciesAccessing), [`GlobalDependenciesAccessing`](./GlobalDependenciesAccessing)
+
+## Initializers
+
+### `init()`
+
+``` swift
+public required init() 
+```
 
 ## Requirements
 

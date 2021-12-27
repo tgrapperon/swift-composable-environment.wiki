@@ -2,9 +2,12 @@
 
   - [ComposableEnvironment](./ComposableEnvironment):
     The base class of your environments.
+  - [GlobalEnvironment](./GlobalEnvironment)
+  - [GlobalDependenciesAccessing](./GlobalDependenciesAccessing)
   - [DerivedEnvironment](./DerivedEnvironment):
     Use this property wrapper to declare child `ComposableEnvironment` in a
     `ComposableEnvironment` subclass.
+  - [ComposableEnvironment](./ComposableEnvironment)
   - [DerivedEnvironment](./DerivedEnvironment):
     Use this property wrapper to declare some child `GlobalEnvironment` in a
     `GlobalEnvironment` parent.
