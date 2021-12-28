@@ -11,6 +11,7 @@
   - [DerivedEnvironment](./DerivedEnvironment):
     Use this property wrapper to declare some child `GlobalEnvironment` in a
     `GlobalEnvironment` parent.
+  - [DependenciesUtilities](./DependenciesUtilities)
   - [Dependency](./Dependency):
     Use this property wrapper to declare depencies in a `ComposableEnvironment` subclass.
   - [AliasBuilder](./AliasBuilder):
@@ -38,11 +39,6 @@
 # Global Typealiases
 
   - [ComposableDependencies](./ComposableDependencies)
-
-# Global Functions
-
-  - [\_createDependencies()](./_createDependencies\(\))
-  - [\_merge(\_:​to:​)](./_merge\(__to_\))
 
 # Extensions
 
