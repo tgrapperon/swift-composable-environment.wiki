@@ -14,8 +14,10 @@ public struct AliasBuilder<Environment> where Environment: ComposableEnvironment
 Add a new dependency alias to the builder
 
 ``` swift
-public func alias<Dependency>(_ dependency: WritableKeyPath<Dependencies, Dependency>,
-                                to default: WritableKeyPath<Dependencies, Dependency>) -> Self 
+public func alias<Dependency>(
+    _ dependency: WritableKeyPath<Dependencies, Dependency>,
+    to default: WritableKeyPath<Dependencies, Dependency>
+  ) -> Self 
 ```
 
 You can chain calls to define multiple aliases:

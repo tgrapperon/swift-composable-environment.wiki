@@ -16,28 +16,33 @@
   - [AliasBuilder](./AliasBuilder):
     A type that is used to configure dependencies aliases when using the `DerivedEnvironment`
     property wrapper.
-  - [Dependencies](./Dependencies):
-    This type acts as a namespace to reference your dependencies.
-  - [DependencyAliases](./DependencyAliases)
   - [Dependency](./Dependency):
     Use this property wrapper to access global depencies anywhere.
   - [AliasBuilder](./AliasBuilder):
     A type that is used to configure dependencies aliases when using the `DerivedEnvironment`
     property wrapper.
+  - [Dependencies](./Dependencies):
+    This type acts as a namespace to reference your dependencies.
+  - [DependencyAliases](./DependencyAliases)
 
 # Protocols
 
-  - [DependencyKey](./DependencyKey):
-    Conform types to this protocol to define dependencies as `Dependencies` computed
-    properties.
   - [GlobalDependenciesAccessing](./GlobalDependenciesAccessing):
     A marker protocol that provides convenient access to global dependencies.
   - [GlobalEnvironment](./GlobalEnvironment):
     A protocol characterizing a type that has no local dependencies.
+  - [DependencyKey](./DependencyKey):
+    Conform types to this protocol to define dependencies as `Dependencies` computed
+    properties.
 
 # Global Typealiases
 
   - [ComposableDependencies](./ComposableDependencies)
+
+# Global Functions
+
+  - [\_createDependencies()](./_createDependencies\(\))
+  - [\_merge(\_:​to:​)](./_merge\(__to_\))
 
 # Extensions
 

@@ -29,6 +29,14 @@
 </details>
 
 <details>
+<summary>Global Functions</summary>
+
+  - [\_createDependencies()](./_createDependencies\(\))
+  - [\_merge(\_:to:)](./_merge\(__to_\))
+
+</details>
+
+<details>
 <summary>Extensions</summary>
 
   - [Reducer](./Reducer)

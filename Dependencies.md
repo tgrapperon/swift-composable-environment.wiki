@@ -43,24 +43,6 @@ class SomeFeatureTests: XCTextCase {
 }
 ```
 
-### `_mergeFromUpstream(_:)`
-
-``` swift
-public mutating func _mergeFromUpstream(_ upstreamDependencies: Dependencies) 
-```
-
-  - Warning: This method is public for implementation reasons. You shouldn't have to call it
-    when using the library.
-
-### `_new()`
-
-``` swift
-public static func _new() -> Self 
-```
-
-  - Warning: This function is public for implementation reasons. You shouldn't have to call it
-    when using the library.
-
 ### `clearAliases()`
 
 Use this static method to reset all aliases you may have set between dependencies.

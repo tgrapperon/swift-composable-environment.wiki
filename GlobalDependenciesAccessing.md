@@ -158,8 +158,9 @@ subscript<Value>(keyPath: WritableKeyPath<Dependencies, Value>) -> Value
 A read-only subcript to directly access a global dependency from `Dependencies`.
 
 ``` swift
-subscript<Value>(dynamicMember keyPath: KeyPath<Dependencies, Value>)
-    -> Value 
+subscript<Value>(
+    dynamicMember keyPath: KeyPath<Dependencies, Value>
+  ) -> Value 
 ```
 
 > 
