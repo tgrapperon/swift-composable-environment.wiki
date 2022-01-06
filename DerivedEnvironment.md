@@ -5,7 +5,7 @@ Use this property wrapper to declare child `ComposableEnvironment` in a
 
 ``` swift
 @propertyWrapper
-public final class DerivedEnvironment<Value> where Value: ComposableEnvironment 
+public final class DerivedEnvironment<Environment> where Environment: ComposableEnvironment 
 ```
 
 You only need to specify the subclass used and its name. You don't need to instantiate the
@@ -40,7 +40,8 @@ struct ParentEnvironment: GlobalEnvironment {
 See `DerivedEnvironment` discussion
 
 ``` swift
-public init(wrappedValue: Value, aliases: ((AliasBuilder<Value>) -> AliasBuilder<Value>)? = nil) 
+public init(wrappedValue: Environment, aliases: ((AliasBuilder<Environment>)
+                                                   -> AliasBuilder<Environment>)? = nil) 
 ```
 
 ### `init(aliases:)`
@@ -48,7 +49,7 @@ public init(wrappedValue: Value, aliases: ((AliasBuilder<Value>) -> AliasBuilder
 See `DerivedEnvironment` discussion
 
 ``` swift
-public init(aliases: ((AliasBuilder<Value>) -> AliasBuilder<Value>)? = nil) 
+public init(aliases: ((AliasBuilder<Environment>) -> AliasBuilder<Environment>)? = nil) 
 ```
 
 ### `init(wrappedValue:aliases:)`
@@ -79,7 +80,7 @@ public init(aliases: ((AliasBuilder<Environment>) -> AliasBuilder<Environment>)?
     *, unavailable,
     message: "@DerivedEnvironment should be used in a ComposableEnvironment class."
   )
-  public var wrappedValue: Value 
+  public var wrappedValue: Environment 
 ```
 
 ### `wrappedValue`
