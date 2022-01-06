@@ -9,7 +9,7 @@ global state, action and environment when the local environment is some `GlobalE
 It accomplishes this by providing 2 transformations to the method:​
 
 ``` swift
-func pullback<GlobalState, GlobalAction, GlobalEnvironment>(
+public func pullback<GlobalState, GlobalAction, GlobalEnvironment>(
     state toLocalState: WritableKeyPath<GlobalState, State>,
     action toLocalAction: CasePath<GlobalAction, Action>
   ) -> Reducer<GlobalState, GlobalAction, GlobalEnvironment> 
@@ -39,7 +39,7 @@ Transforms a reducer that works on local state, action, and environment into one
 global state, action and environmentwhen the local environment is  a `GlobalEnvironment`.
 
 ``` swift
-func pullback<GlobalState, GlobalAction, GlobalEnvironment>(
+public func pullback<GlobalState, GlobalAction, GlobalEnvironment>(
     state toLocalState: CasePath<GlobalState, State>,
     action toLocalAction: CasePath<GlobalAction, Action>,
     breakpointOnNil: Bool = true,
@@ -76,7 +76,7 @@ an element into one that works on an identified array of elements, when the loca
 is some `GlobalEnvironment`.
 
 ``` swift
-func forEach<GlobalState, GlobalAction, GlobalEnvironment, ID>(
+public func forEach<GlobalState, GlobalAction, GlobalEnvironment, ID>(
     state toLocalState: WritableKeyPath<GlobalState, IdentifiedArray<ID, State>>,
     action toLocalAction: CasePath<GlobalAction, (ID, Action)>,
     breakpointOnNil: Bool = true,
@@ -105,7 +105,7 @@ an element into one that works on a dictionary of element values, when the local
 is some `GlobalEnvironment`.
 
 ``` swift
-func forEach<GlobalState, GlobalAction, GlobalEnvironment, Key>(
+public func forEach<GlobalState, GlobalAction, GlobalEnvironment, Key>(
     state toLocalState: WritableKeyPath<GlobalState, [Key: State]>,
     action toLocalAction: CasePath<GlobalAction, (Key, Action)>,
     breakpointOnNil: Bool = true,
@@ -135,7 +135,7 @@ global state, action and environment when the local environment is a subclass of
 It accomplishes this by providing 2 transformations to the method:​
 
 ``` swift
-func pullback<GlobalState, GlobalAction, GlobalEnvironment>(
+public func pullback<GlobalState, GlobalAction, GlobalEnvironment>(
     state toLocalState: WritableKeyPath<GlobalState, State>,
     action toLocalAction: CasePath<GlobalAction, Action>
   ) -> Reducer<GlobalState, GlobalAction, GlobalEnvironment>
@@ -167,7 +167,7 @@ global state, action and environmentwhen the local environment is a subclass of
 `ComposableEnvironment`.
 
 ``` swift
-func pullback<GlobalState, GlobalAction, GlobalEnvironment>(
+public func pullback<GlobalState, GlobalAction, GlobalEnvironment>(
     state toLocalState: CasePath<GlobalState, State>,
     action toLocalAction: CasePath<GlobalAction, Action>,
     breakpointOnNil: Bool = true,
@@ -205,7 +205,7 @@ an element into one that works on an identified array of elements, when the loca
 is  a subclass of`ComposableEnvironment`.
 
 ``` swift
-func forEach<GlobalState, GlobalAction, GlobalEnvironment, ID>(
+public func forEach<GlobalState, GlobalAction, GlobalEnvironment, ID>(
     state toLocalState: WritableKeyPath<GlobalState, IdentifiedArray<ID, State>>,
     action toLocalAction: CasePath<GlobalAction, (ID, Action)>,
     breakpointOnNil: Bool = true,
@@ -235,7 +235,7 @@ an element into one that works on a dictionary of element values, when the local
 is a subclass of`ComposableEnvironment`.
 
 ``` swift
-func forEach<GlobalState, GlobalAction, GlobalEnvironment, Key>(
+public func forEach<GlobalState, GlobalAction, GlobalEnvironment, Key>(
     state toLocalState: WritableKeyPath<GlobalState, [Key: State]>,
     action toLocalAction: CasePath<GlobalAction, (Key, Action)>,
     breakpointOnNil: Bool = true,

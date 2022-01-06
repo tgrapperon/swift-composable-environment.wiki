@@ -47,7 +47,10 @@ public init(_ keyPath: WritableKeyPath<Dependencies, Value>)
 ### `init(_:)`
 
 ``` swift
-@available(*, unavailable, message: """
+@available(
+    *, unavailable,
+    message:
+      """
   @Dependency should be used in conjunction with a `WritableKeyPath`. Please implement a setter
   part in the `Dependencies`'s computed property for this dependency.
   """
@@ -68,7 +71,9 @@ public init(_ keyPath: KeyPath<Dependencies, Value>)
 ### `wrappedValue`
 
 ``` swift
-@available(*, unavailable, message: "@Dependency should be used in a ComposableEnvironment class.")
+@available(
+    *, unavailable, message: "@Dependency should be used in a ComposableEnvironment class."
+  )
   public var wrappedValue: Value 
 ```
 

@@ -56,8 +56,10 @@ public init(aliases: ((AliasBuilder<Value>) -> AliasBuilder<Value>)? = nil)
 See `DerivedEnvironment` discussion
 
 ``` swift
-public init(wrappedValue: Environment,
-              aliases: ((AliasBuilder<Environment>) -> AliasBuilder<Environment>)? = nil) 
+public init(
+    wrappedValue: Environment,
+    aliases: ((AliasBuilder<Environment>) -> AliasBuilder<Environment>)? = nil
+  ) 
 ```
 
 ### `init(aliases:)`
@@ -73,8 +75,10 @@ public init(aliases: ((AliasBuilder<Environment>) -> AliasBuilder<Environment>)?
 ### `wrappedValue`
 
 ``` swift
-@available(*, unavailable,
-             message: "@DerivedEnvironment should be used in a ComposableEnvironment class.")
+@available(
+    *, unavailable,
+    message: "@DerivedEnvironment should be used in a ComposableEnvironment class."
+  )
   public var wrappedValue: Value 
 ```
 

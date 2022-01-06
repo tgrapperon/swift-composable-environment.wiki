@@ -1,7 +1,10 @@
 # GlobalDependenciesAccessing
 
 ``` swift
-@available(*, deprecated, message: """
+@available(
+  *, deprecated,
+  message:
+    """
   If you are transitioning from `GlobalEnvironment`, you should make sure that is type is a \
   subclass of `ComposableEnvironment`.
   
@@ -11,7 +14,8 @@
   If you are not transitioning from `GlobalEnvironment`, you should not have to use this type \
   at all. It is only provided to help transitioning projects from `GlobalEnvironment` to \
   `ComposableEnvironment`.
-  """)
+  """
+)
 open class GlobalDependenciesAccessing: ComposableEnvironment 
 ```
 
@@ -35,7 +39,7 @@ Use this function to set the values of a given dependency for the global environ
 
 ``` swift
 @discardableResult
-  func with<V>(_ keyPath: WritableKeyPath<Dependencies, V>, _ value: V) -> Self 
+  public func with<V>(_ keyPath: WritableKeyPath<Dependencies, V>, _ value: V) -> Self 
 ```
 
 Calls to this function are chainable, and you can specify any `Dependencies`
@@ -64,7 +68,7 @@ LocalEnvironment()
 Identify a dependency to another one.
 
 ``` swift
-func aliasing<Value>(
+public func aliasing<Value>(
     _ dependency: WritableKeyPath<Dependencies, Value>,
     to default: WritableKeyPath<Dependencies, Value>
   ) -> Self 
@@ -120,7 +124,7 @@ Use this function to set the values of a given dependency for the global environ
 
 ``` swift
 @discardableResult
-  func with<V>(_ keyPath: WritableKeyPath<Dependencies, V>, _ value: V) -> Self 
+  public func with<V>(_ keyPath: WritableKeyPath<Dependencies, V>, _ value: V) -> Self 
 ```
 
 Calls to this function are chainable, and you can specify any `Dependencies`
@@ -150,7 +154,7 @@ A read-write subcript to directly access a dependency from its `KeyPath` in
 `Dependencies`.
 
 ``` swift
-subscript<Value>(keyPath: WritableKeyPath<Dependencies, Value>) -> Value 
+public subscript<Value>(keyPath: WritableKeyPath<Dependencies, Value>) -> Value 
 ```
 
 ### `subscript(dynamicMember:)`
@@ -158,7 +162,7 @@ subscript<Value>(keyPath: WritableKeyPath<Dependencies, Value>) -> Value
 A read-only subcript to directly access a global dependency from `Dependencies`.
 
 ``` swift
-subscript<Value>(
+public subscript<Value>(
     dynamicMember keyPath: KeyPath<Dependencies, Value>
   ) -> Value 
 ```
@@ -170,7 +174,7 @@ subscript<Value>(
 Identify a dependency to another one.
 
 ``` swift
-func aliasing<Value>(
+public func aliasing<Value>(
     _ dependency: WritableKeyPath<Dependencies, Value>,
     to default: WritableKeyPath<Dependencies, Value>
   ) -> Self 

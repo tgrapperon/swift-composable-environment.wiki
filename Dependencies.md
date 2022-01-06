@@ -30,7 +30,7 @@ Use this static method to reset all aliases you may have set between dependencie
 You typically call this method during the `setUp()` method of some `XCTestCase` subclass:​
 
 ``` swift
-static func clearAliases() 
+public static func clearAliases() 
 ```
 
 ``` swift
@@ -49,7 +49,7 @@ Use this static method to reset all aliases you may have set between dependencie
 You typically call this method during the `setUp()` method of some `XCTestCase` subclass:​
 
 ``` swift
-static func clearAliases() 
+public static func clearAliases() 
 ```
 
 ``` swift
@@ -68,7 +68,7 @@ Use this static method to reset all global depedencies to their default values.
 You typically call this method during the `setUp()` method of some `XCTestCase` subclass:​
 
 ``` swift
-static func reset() 
+public static func reset() 
 ```
 
 ``` swift
