@@ -1,6 +1,6 @@
 # Dependency
 
-Use this property wrapper to access global depencies anywhere.
+Use this property wrapper to declare depencies in a `ComposableEnvironment` subclass.
 
 ``` swift
 @propertyWrapper
@@ -8,7 +8,9 @@ public struct Dependency<Value>
 ```
 
 You reference the dependency by its `KeyPath` originating from  `Dependencies`, and
-you declare its name in the local environment. The dependency should not be instantiated.
+you declare its name in the local environment. The dependency should not be instantiated, as it
+is either inherited from a `ComposableEnvironment` parent, or installed with
+`ComposableEnvironment/with(_:_:)`.
 
 For example, if the dependency is declared as:
 
@@ -24,7 +26,7 @@ extension Dependencies {
 you can install it in `LocalEnvironment` like:
 
 ``` swift
-struct LocalEnvironment {
+class LocalEnvironment: ComposableEnvironment {
   @Dependency(\.uuidGenerator) var uuid
 }
 ```

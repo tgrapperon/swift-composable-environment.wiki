@@ -4,7 +4,7 @@ A type that is used to configure dependencies aliases when using the `DerivedEnv
 property wrapper.
 
 ``` swift
-public struct AliasBuilder<Environment> where Environment: GlobalDependenciesAccessing 
+public struct AliasBuilder<Environment> where Environment: ComposableEnvironment 
 ```
 
 ## Methods

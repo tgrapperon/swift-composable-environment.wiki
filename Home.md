@@ -11,6 +11,9 @@
   - [DerivedEnvironment](./DerivedEnvironment):
     Use this property wrapper to declare some child `GlobalEnvironment` in a
     `GlobalEnvironment` parent.
+  - [Compatible](./Compatible):
+    This namespace is used to provide non-clashing variants to the `DependencyKey` protocol and the
+    `@Dependency` property wrapper.
   - [DependenciesUtilities](./DependenciesUtilities)
   - [Dependency](./Dependency):
     Use this property wrapper to declare depencies in a `ComposableEnvironment` subclass.
@@ -39,6 +42,10 @@
 # Global Typealiases
 
   - [ComposableDependencies](./ComposableDependencies)
+  - [ComposableEnvironmentDependency](./ComposableEnvironmentDependency):
+    Convenience typealias in case of name clashes. See `Compatible.Dependency`.
+  - [ComposableEnvironmentDependency](./ComposableEnvironmentDependency):
+    Convenience typealias in case of name clashes. See `Compatible.Dependency`.
 
 # Extensions
 

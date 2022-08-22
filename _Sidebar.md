@@ -2,6 +2,7 @@
 <summary>Types</summary>
 
   - [AliasBuilder](./AliasBuilder)
+  - [Compatible](./Compatible)
   - [ComposableEnvironment](./ComposableEnvironment)
   - [Dependencies](./Dependencies)
   - [DependenciesUtilities](./DependenciesUtilities)
@@ -26,6 +27,7 @@
 <summary>Global Typealiases</summary>
 
   - [ComposableDependencies](./ComposableDependencies)
+  - [ComposableEnvironmentDependency](./ComposableEnvironmentDependency)
 
 </details>
 

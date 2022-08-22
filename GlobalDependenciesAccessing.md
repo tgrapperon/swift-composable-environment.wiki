@@ -1,13 +1,23 @@
 # GlobalDependenciesAccessing
 
-A marker protocol that provides convenient access to global dependencies.
-
 ``` swift
-public protocol GlobalDependenciesAccessing 
-```
+@available(
+  *, deprecated,
+  message:
+    """
+  If you are transitioning from `GlobalEnvironment`, you should make sure that is type is a \
+  subclass of `ComposableEnvironment`.
+  
+  If your environment is a `struct`, replacing this by `class` should allow the project to build \
+  and run again as a temporary workaround.
 
-This protocol has not requirements. By conforming to it you expose some convenient methods to
-setup and access global depencies.
+  If you are not transitioning from `GlobalEnvironment`, you should not have to use this type \
+  at all. It is only provided to help transitioning projects from `GlobalEnvironment` to \
+  `ComposableEnvironment`.
+  """
+)
+open class GlobalDependenciesAccessing: ComposableEnvironment 
+```
 
 ## Inheritance
 
